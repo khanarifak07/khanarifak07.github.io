@@ -73,6 +73,7 @@ export type Project = {
   status?: string;
   problem: string;
   solution: string;
+  highlights: string[]; // short, keyword-rich points shown as a list
   tools: string[];
   link?: { label: string; href: string };
 };
@@ -85,19 +86,17 @@ export const projects: Project[] = [
     role: "Full-stack Developer",
     status: "In production",
     problem:
-      "Vehicle dealers need to take part in live auctions and manage their purchases in one place.",
+      "Vehicle dealers need one mobile app to join live auctions, place bids in real time and manage the vehicles they buy.",
     solution:
-      "A vehicle auction platform with secure authentication, real-time updates and bidding workflows. I integrated Razorpay for payments and later migrated the app to the Cashfree payment gateway, and I manage its Android and iOS production releases.",
-    tools: [
-      "Flutter",
-      "Dart",
-      "REST APIs",
-      "Firebase",
-      "Razorpay",
-      "Cashfree",
-      "Algolia Search",
-      "Microsoft Clarity",
+      "A cross-platform vehicle auction app for Android and iOS, built with Flutter and Dart on top of REST APIs and Firebase services.",
+    highlights: [
+      "Live bidding workflows with real-time auction updates.",
+      "Secure authentication and user management for dealer accounts.",
+      "Payment gateway integration: Razorpay first, later migrated to Cashfree.",
+      "Algolia Search for vehicle search and Microsoft Clarity for user analytics.",
+      "Android and iOS production releases, from store submission to version updates.",
     ],
+    tools: ["Flutter", "Dart", "REST APIs", "Firebase", "Razorpay", "Cashfree", "Algolia Search", "Microsoft Clarity"],
     // TODO: this is a Play Store search link from the resume; replace with the direct app listing URL.
     link: {
       label: "Play Store",
@@ -111,9 +110,14 @@ export const projects: Project[] = [
     role: "Full-stack Developer",
     status: "In production",
     problem:
-      "People buying a second-hand bike need to find the right one and a way to finance it.",
+      "Buying a second-hand bike means finding the right vehicle and arranging a loan, usually in two separate places.",
     solution:
-      "A second-hand bike marketplace with loan eligibility and financing workflows for buyers, plus an admin-driven demand listing system that improves inventory matching.",
+      "A second-hand bike marketplace app built with Flutter and Firebase that puts listings and financing in the same flow.",
+    highlights: [
+      "Loan eligibility checks and financing workflows for buyers.",
+      "Admin-driven demand listing system that matches inventory to what buyers are looking for.",
+      "In production on the Google Play Store.",
+    ],
     tools: ["Flutter", "Firebase"],
     link: {
       label: "Play Store",
@@ -127,9 +131,15 @@ export const projects: Project[] = [
     role: "Support Developer",
     status: "In production",
     problem:
-      "A food delivery service needed a customer app built from the ground up.",
+      "A food delivery service needed a customer mobile app built from the ground up.",
     solution:
-      "Built the app from scratch in Flutter, designed the database architecture and integrated the core business logic, coordinating work within a team of four developers.",
+      "A food delivery app developed from scratch in Flutter with a Firebase backend.",
+    highlights: [
+      "Designed the database architecture for the app.",
+      "Integrated the core business logic for the food delivery flow.",
+      "Coordinated development within a team of four developers.",
+      "In production on the Google Play Store.",
+    ],
     tools: ["Flutter", "Firebase"],
     link: {
       label: "Play Store",
@@ -142,10 +152,15 @@ export const projects: Project[] = [
     short: "AC",
     role: "Lead Developer",
     problem:
-      "Build a complete e-commerce app end to end: client, API, database and image handling.",
+      "Build a complete e-commerce app end to end: mobile client, backend API, database and image handling.",
     solution:
-      "A full-stack e-commerce application with APIs I designed, MongoDB for data, and image uploads through Multer and Cloudinary.",
-    tools: ["Flutter", "Node.js", "MongoDB", "Multer", "Cloudinary"],
+      "A full-stack e-commerce application with a Flutter client and a Node.js backend.",
+    highlights: [
+      "Designed the REST APIs that power the app.",
+      "MongoDB for data management.",
+      "Product image uploads with Multer and Cloudinary.",
+    ],
+    tools: ["Flutter", "Node.js", "REST APIs", "MongoDB", "Multer", "Cloudinary"],
     // TODO: no link in the resume. Add the repo, e.g.
     // link: { label: "GitHub", href: "https://github.com/khanarifak07/REPO-NAME" },
   },

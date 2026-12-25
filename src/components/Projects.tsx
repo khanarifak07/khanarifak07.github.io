@@ -46,6 +46,12 @@ export function Projects() {
                   <dd>{project.solution}</dd>
                 </dl>
 
+                <ul className="highlights">
+                  {project.highlights.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
+
                 <ul className="tags">
                   {project.tools.map((tool) => (
                     <li key={tool}>{tool}</li>

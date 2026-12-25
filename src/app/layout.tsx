@@ -6,7 +6,20 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: `${site.name} | ${site.role}`,
-  description: `Portfolio of ${site.name}, a ${site.role} building cross-platform mobile apps with Flutter, Node.js and Firebase.`,
+  description: `Portfolio of ${site.name}, a ${site.role} in ${site.location}. Cross-platform Android and iOS apps built with Flutter, Dart, Node.js, Firebase and REST APIs.`,
+  keywords: [
+    "Flutter Developer",
+    "Mobile App Developer",
+    "Dart",
+    "Android",
+    "iOS",
+    "Node.js",
+    "Firebase",
+    "REST APIs",
+    "Razorpay",
+    "Cashfree",
+    "Mumbai",
+  ],
 };
 
 // Runs before first paint so the saved (or system) theme is applied without a flash.
