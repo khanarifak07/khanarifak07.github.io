@@ -7,7 +7,7 @@ import { Skills } from "@/components/Skills";
 import { Projects } from "@/components/Projects";
 import { Timeline } from "@/components/Timeline";
 import { Contact } from "@/components/Contact";
-import { site } from "@/data/site";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -24,14 +24,7 @@ export default function Home() {
         <Timeline />
         <Contact />
       </main>
-      <footer className="site-footer">
-        <div className="container">
-          <p>
-            © {new Date().getFullYear()} {site.name}
-          </p>
-          <p className="mono">Process finished with exit code 0</p>
-        </div>
-      </footer>
+      <Footer />
       <DevTools />
     </Providers>
   );

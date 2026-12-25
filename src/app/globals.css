@@ -704,12 +704,44 @@ a:hover .arrow { transform: translate(3px, -3px); }
 
 /* Footer. Extra bottom padding keeps it clear of the toolbar. */
 .site-footer {
-  padding: 28px 0 112px;
+  padding: clamp(40px, 7vw, 88px) 0 112px;
+  border-top: 1px solid var(--line);
+  overflow: hidden;
+}
+/* The name, sized so it spans the full width of the page. */
+.big-name {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: min(calc((100vw - 48px) / 5.3), 210px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  user-select: none;
+}
+.big-mask { display: inline-block; overflow: hidden; padding-top: 0.08em; }
+.big-space { width: 0.12em; }
+.big-letter {
+  display: inline-block;
+  transform-origin: 0 100%;
+  cursor: default;
+  transition: color 0.2s ease;
+}
+.big-letter:hover { color: var(--accent); }
+/* Letters after the space take the accent colour, matching the hero. */
+.big-space ~ .big-mask .big-letter { color: var(--accent); }
+.big-space ~ .big-mask .big-letter:hover { color: var(--text); }
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-top: 28px;
+  padding-top: 20px;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 0.8125rem;
 }
-.site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; }
 
 /* ==========================================================
    Developer toolbar and performance overlay
